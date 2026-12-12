@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Каталог настольных игр с подбором по числу игроков и длительности партии.">
+<title>Аккаунт · Игротека</title>
+<link rel="icon" href="/img/logo.png" type="image/png">
+<link rel="stylesheet" href="/style.css">
+<script defer src="/app.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">К содержанию</a>
+<header class="site-header"><div class="shell header-inner">
+<a class="brand" href="/index.html"><img src="/img/logo.png" width="36" height="36" alt="">Игротека</a>
+<nav aria-label="Основное меню"><a href="/index.html">Главная</a><a href="/catalog.html">Каталог</a><a href="/game.html">Об игре</a><a href="/comparison.html">Сравнение</a><a href="/contacts.html">Контакты</a><a href="/account.html" aria-current="page">Аккаунт</a></nav>
+</div></header>
+<main id="main">
+<div class="shell section"><div class="page-heading"><h1>Аккаунт</h1><p>Сохраняйте игры для сравнения и открывайте список после входа.</p></div>
+<p id="status" role="status">Проверяем вход…</p>
+<section id="profile" class="panel auth" hidden><h2>Ваш профиль</h2><p id="profile-email"></p><div class="form-actions"><a class="button" href="/comparison.html">Моё сравнение</a><button id="logout" class="button outline" type="button">Выйти</button></div></section>
+<section id="guest" class="panel auth" hidden><h2 id="auth-heading">Вход</h2><div class="form-actions auth-tabs"><button class="button" id="login-tab" type="button" aria-pressed="true">Вход</button><button class="button outline" id="register-tab" type="button" aria-pressed="false">Регистрация</button></div>
+<form id="auth" novalidate>
+<label class="field">Email<input name="email" type="email" autocomplete="email" maxlength="254" required aria-describedby="email-error"><small class="error" id="email-error"></small></label><label class="field">Пароль<input name="password" type="password" autocomplete="current-password" minlength="8" maxlength="128" required aria-describedby="password-error"><small class="error" id="password-error"></small></label>
+<button class="button" type="submit">Войти</button><p class="form-status" role="status"></p></form></section></div></main>
+<footer class="site-footer"><div class="shell footer-inner"><a class="brand" href="/index.html"><img src="/img/logo.png" width="29" height="29" alt="">Игротека</a><a href="/contacts.html">Обратная связь</a></div></footer>
+</body></html>

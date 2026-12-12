@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Каталог настольных игр с подбором по числу игроков и длительности партии.">
+<title>Каталог · Игротека</title>
+<link rel="icon" href="/img/logo.png" type="image/png">
+<link rel="stylesheet" href="/style.css">
+<script defer src="/app.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">К содержанию</a>
+<header class="site-header"><div class="shell header-inner">
+<a class="brand" href="/index.html"><img src="/img/logo.png" width="36" height="36" alt="">Игротека</a>
+<nav aria-label="Основное меню"><a href="/index.html">Главная</a><a href="/catalog.html" aria-current="page">Каталог</a><a href="/game.html">Об игре</a><a href="/comparison.html">Сравнение</a><a href="/contacts.html">Контакты</a><a href="/account.html">Аккаунт</a></nav>
+</div></header>
+<main id="main">
+<div class="shell section"><div class="page-heading"><h1>Каталог настольных игр</h1><p>Подберите игры по составу компании и максимальному времени партии.</p></div>
+<form id="filters" class="panel filters" novalidate>
+<label class="field">Название<input name="search" type="search" placeholder="Например, Азул" maxlength="80" aria-describedby="search-error"><small class="error" id="search-error"></small></label><label class="field">Число игроков<input name="players" type="number" min="1" max="20" step="1" placeholder="Любое" aria-describedby="players-error"><small class="error" id="players-error"></small></label><label class="field">Максимум минут<input name="minutes" type="number" min="1" max="600" step="1" placeholder="Без ограничения" aria-describedby="minutes-error"><small class="error" id="minutes-error"></small></label>
+<label class="field">Сортировка<select name="sort"><option value="default">По умолчанию</option><option value="title">По названию</option><option value="time">Сначала короткие</option><option value="price">Сначала дешевле</option></select><small class="error"></small></label>
+<div class="form-actions"><button class="button outline" type="reset">Сбросить</button></div></form>
+<p id="status" class="catalog-status" role="status">Загружаем игры…</p><div id="game-list" class="cards"></div></div></main>
+<footer class="site-footer"><div class="shell footer-inner"><a class="brand" href="/index.html"><img src="/img/logo.png" width="29" height="29" alt="">Игротека</a><a href="/contacts.html">Обратная связь</a></div></footer>
+</body></html>
