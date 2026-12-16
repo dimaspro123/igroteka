@@ -1,0 +1,1 @@
+{"name":"igroteka","private":true,"version":"1.0.0","type":"module","engines":{"node":">=22.13.0"},"scripts":{"build":"node build.js","start":"node local.js","dev":"node build.js && node local.js","test":"node --test"}}
